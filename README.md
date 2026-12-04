@@ -104,12 +104,15 @@ Four products on **one multi-tenant engine** for n8n Cloud: **ReplyFast** (speed
 ### 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=null-ptr-dev&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&rank_icon=github" alt="stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=null-ptr-dev&theme=tokyonight&hide_border=true&background=0f172a&ring=38bdf8&fire=0ea5e9&currStreakLabel=38bdf8" alt="streak" />
+  <img height="170" src="https://streak-stats.demolab.com?user=null-ptr-dev&theme=tokyonight&hide_border=true&background=0f172a&ring=38bdf8&fire=0ea5e9&currStreakLabel=38bdf8" alt="contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=null-ptr-dev&bg_color=0f172a&color=94a3b8&line=38bdf8&point=e2e8f0&area=true&area_color=1e3a8a&hide_border=true" alt="activity graph" width="95%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/null-ptr-dev/null-ptr-dev/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/null-ptr-dev/null-ptr-dev/output/github-snake.svg" />
+    <img alt="contribution graph" src="https://raw.githubusercontent.com/null-ptr-dev/null-ptr-dev/output/github-snake-dark.svg" width="95%" />
+  </picture>
 </p>
 
 ---
