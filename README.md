@@ -42,6 +42,18 @@
   <img src="https://raw.githubusercontent.com/null-ptr-dev/null-ptr-dev/output/github-snake-dark.svg" width="100%" alt="contribution snake" />
 </p>
 
+<h2 align="center"><code>&gt; ./null_city</code></h2>
+
+<p align="center">
+  <img src="assets/null-city.svg" width="100%" alt="NULL CITY — animated skyline based on public repository activity" />
+</p>
+
+<h2 align="center"><code>&gt; ./null_network</code></h2>
+
+<p align="center">
+  <img src="assets/null-network.svg" width="100%" alt="NULL NETWORK — rotating globe with simulated packet flow, not live telemetry" />
+</p>
+
 <h2 align="center"><code>&gt; ./philosophy</code></h2>
 
 <p align="center">
