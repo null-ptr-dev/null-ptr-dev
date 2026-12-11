@@ -23,7 +23,7 @@
   <text class="title g1" x="600" y="160" fill="#ff0055">null-ptr-dev</text>
   <text class="title g2" x="600" y="160" fill="#00e5ff">null-ptr-dev</text>
   <text class="title" x="600" y="160" fill="#00ff41" filter="url(#glow)">null-ptr-dev</text>
-  <text class="sub" x="600" y="210">&gt; developer · security-minded · builder<tspan class="cur">_</tspan></text>
+  <text class="sub" x="600" y="210">&gt; developer · security analyst · builder<tspan class="cur">_</tspan></text>
 </g>
 <rect x="1" y="1" width="1198" height="298" fill="none" stroke="#006b1b" stroke-width="2" rx="10"/>
 </svg>
