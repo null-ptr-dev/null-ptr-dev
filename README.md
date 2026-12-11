@@ -38,10 +38,6 @@
 </p>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=null-ptr-dev&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=8B949E&dates=8B949E&stroke=00FF41" alt="streak" />
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/null-ptr-dev/null-ptr-dev/output/github-snake-dark.svg" width="100%" alt="contribution snake" />
 </p>
 
